@@ -71,7 +71,7 @@ public class Products {
 			}
 		}
 		
-		System.out.println("Min price =" +min);
+		System.out.println("Min price = " +min);
 		System.out.println("2nd Min price = " +secondMin);
 		System.out.println("3rd Min price = " +thirdMin);
 		
@@ -79,10 +79,4 @@ public class Products {
 		
 	}
 	
-	public static void main(String[] args) {
-		Products obj = new Products();
-		obj.getProduct();
-		
-	}
-
 }
